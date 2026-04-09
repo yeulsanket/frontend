@@ -10,7 +10,16 @@ module.exports = {
                 primary: {
                     DEFAULT: '#0C831F',
                     tint: '#E8F5E9',
-                },
+                   
+                
+                
+                
+                
+                
+                    
+                
+                
+            },
                 text: {
                     dark: '#1D1D1D',
                     muted: '#6B7280',
